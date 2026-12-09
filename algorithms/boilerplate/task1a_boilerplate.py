@@ -19,7 +19,7 @@
 '''
 
 # Team ID:          [ 2637 ]
-# Author List:		[ Aarush,Rahul,Priyanka,Kritika]
+# Author List:		[ Aarush. ]
 # Filename:		    task1a_boilerplate.py
 # Functions:
 #			        [ Comma separated list of functions in this file ]
